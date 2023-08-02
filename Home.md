@@ -1,1 +1,3 @@
-Welcome to the dcsqs wiki!
+# Quick Startups
+## Fixed Wing
+* [F15E](./F15E)
