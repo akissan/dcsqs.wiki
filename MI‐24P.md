@@ -36,29 +36,30 @@
 10. RIGHT SHUT OFF LEVER `UP -> DOWN`
 11. RPM `Wait for 2 to idle`
 
-[ПЗУ & THROTTLE]
+### [ПЗУ & THROTTLE]
 1. ENGINE DUST PROTECTION (ПЗУ) `OFF -> ON`
 2. THROTTLE `0% -> 100%`
 
-[BATTERIES]
+### [BATTERIES]
 1. GENERATORS LEFT & RIGHT `OFF -> ON`
 2. TRANSFORMER 115 & 36 `OFF -> ON`
 3. INVERTER 1 (ПО-750А) `ON -> OFF`
 4. POWER FROM BATT `ON -> OFF`
 5. RECTIFIERS LEFT & RIGHT `OFF -> ON`
 
-[APU]
-1. ON -> OFF
 
-[LEFT WALL & FRONT PANEL & FAN]
-1. 12 Navigation switches (All except ДВС на ДИСС / ...TO DOPPLER) `OFF -> ON`
-2. BLINK `OFF -> ON`
-3. RWR `OFF -> ON`
-4. ARK-U2 `OFF -> ON`
-5. GYRO SYNC `Hold 3 sec`
-6. VERT GYROS 1 & 2 `CAGE by holding a bit`
-7. ADJUST STOPS `OFF -> ON`
-8. FAN `OFF -> ON`
+### [LEFT WALL]
+1. APU `ON -> OFF`
+2. 12 Navigation switches (All except ДВС на ДИСС / ...TO DOPPLER) `OFF -> ON`
+3. BLINK `OFF -> ON`
+4. RWR `OFF -> ON`
+5. ARK-U2 `OFF -> ON`
+
+### [LEFT WALL & FRONT PANEL]
+1. GYRO SYNC `Hold 3 sec`
+2. VERT GYROS 1 & 2 `CAGE by holding a bit`
+3. ADJUST STOPS `OFF -> ON`
+4. FAN `OFF -> ON`
 
 
 
