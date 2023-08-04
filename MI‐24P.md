@@ -1,25 +1,29 @@
 # Mi-24P Quick Startup
 
-[CBs]
-1. LEFT & RIGHT CB PANELS `PULL LEVER UP`
 
-[BATTERIES]
+
+### [CBs]
+<img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/assets/3441161/fa1c8a06-a86b-4817-b0e7-17564cad2fa6">
+1. LEFT & RIGHT CB PANELS `PULL LEVER UP`
+<br clear="both"/>
+
+### [BATTERIES]
 1. LEFT & RIGHT BATTERIES `OFF -> ON`
 2. POWER FROM BATT `OFF -> ON`
 3. INVERTER 1 (ПО-750А) `OFF -> ON`
 
-[CANOPY]
+### [CANOPY]
 1. CANOPY `CLOSE`
 
-[FUEL CONTROL]
+### [FUEL CONTROL]
 1. 5 Fuel switches `OFF -> ON`
 2. 4 Fuel boost pumps `OFF -> ON`
 
-[BRAKES]
+### [BRAKES]
 1. Rotor Brake `DISENGAGE`
 2. Wheel Brake `ENGAGE`
 
-[APU & RPM & SEAL & SHUT OFF LEVELS]
+### [APU & RPM & SEAL & SHUT OFF LEVELS]
 1. APU START `CLICK`
 2. SEAL `-> OPEN`
 3. START (Left) ENGINE `CLICK`
