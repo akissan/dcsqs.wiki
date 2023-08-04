@@ -5,12 +5,14 @@
 ### Circuit Breakers
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CB.png">
+
 * LEFT & RIGHT CB PANELS `PULL LEVER UP`
 <br clear="both"/>
 
 ### Batteries
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/ELECTRO.png">
+
 1. LEFT & RIGHT BATTERIES `OFF -> ON`
 2. POWER FROM BATT `OFF -> ON`
 3. INVERTER 1 (ПО-750А) `OFF -> ON`
@@ -20,6 +22,7 @@
 ### Canopy
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CANOPY.png">
+
 * CANOPY `CLOSE`
 <br clear="both"/>
 
@@ -27,6 +30,7 @@
 ### Fuel
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/FUEL.png">
+
 1. 5 Fuel switches `OFF -> ON`
 2. 4 Fuel boost pumps `OFF -> ON`
 <br clear="both"/>
@@ -34,6 +38,7 @@
 ### Brakes
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/STOPS.png">
+
 1. Rotor Brake `DISENGAGE`
 2. Wheel Brake `ENGAGE`
 <br clear="both"/>
@@ -41,6 +46,7 @@
 ### APU
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/APU.png">
+
 1. APU START `CLICK`
 2. SEAL `-> OPEN`
 3. START (Left) ENGINE `CLICK`
@@ -57,6 +63,7 @@
 ### Throttle
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/THROTTLE.png">
+
 1. ENGINE DUST PROTECTION (ПЗУ) `OFF -> ON`
 2. THROTTLE `0% -> 100% using RMB`
 <br clear="both"/>
@@ -64,6 +71,7 @@
 ### Generators
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/ELECTRO_2.png">
+
 1. GENERATORS LEFT & RIGHT `OFF -> ON`
 2. TRANSFORMER 115 & 36 `OFF -> ON`
 3. INVERTER 1 (ПО-750А) `ON -> OFF`
@@ -74,6 +82,7 @@
 ### Navigation, RWR
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/NAV.png">
+
 1. APU `ON -> OFF`
 2. 12 Navigation switches (All except ДВС на ДИСС / ...TO DOPPLER) `OFF -> ON`
 3. BLINK `OFF -> ON`
@@ -84,6 +93,7 @@
 ### Fan (& Gyros)
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CAGE.png">
+
 1. GYRO SYNC `Hold 3 sec`
 2. VERT GYROS 1 & 2 `CAGE by holding a bit`
 3. ADJUST STOPS `OFF -> ON`
