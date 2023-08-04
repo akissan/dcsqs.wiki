@@ -1,1 +1,71 @@
 # Mi-24P Quick Startup
+
+[CBs]
+LEFT & RIGHT CB PANELS `PULL LEVER UP`
+
+
+[BATTERIES]
+LEFT & RIGHT BATTERIES `OFF -> ON`
+POWER FROM BATT `OFF -> ON`
+INVERTER 1 (ПО-750А) `OFF -> ON`
+
+[CANOPY]
+CANOPY `CLOSE`
+
+[FUEL CONTROL]
+5 Fuel switches `OFF -> ON`
+4 Fuel boost pumps `OFF -> ON`
+
+[BRAKES]
+Rotor Brake `DISENGAGE`
+Wheel Brake `ENGAGE`
+
+[APU & RPM & SEAL & SHUT OFF LEVELS]
+APU START `CLICK`
+SEAL `-> OPEN`
+START (Left) ENGINE `CLICK`
+RPM `Wait for 1 to increase`
+LEFT SHUT OFF LEVER `UP -> DOWN`
+RPM `Wait for idle`
+ENGINE START SELECTOR `LEFT -> RIGHT`
+START (Right) ENGINE `CLICK`
+RPM `Wait for 2 to increase`
+RIGHT SHUT OFF LEVER `UP -> DOWN`
+RPM `Wait for 2 to idle`
+
+[ПЗУ & THROTTLE]
+ENGINE DUST PROTECTION (ПЗУ) `OFF -> ON`
+THROTTLE `0% -> 100%`
+
+[BATTERIES]
+GENERATORS LEFT & RIGHT `OFF -> ON`
+TRANSFORMER 115 & 36 `OFF -> ON`
+INVERTER 1 (ПО-750А) `ON -> OFF`
+POWER FROM BATT `ON -> OFF`
+RECTIFIERS LEFT & RIGHT `OFF -> ON`
+
+[APU]
+ON -> OFF
+
+[LEFT WALL]
+12 Navigation switches (All except ДВС на ДИСС / ...TO DOPPLER) `OFF -> ON`
+BLINK `OFF -> ON`
+RWR `OFF -> ON`
+ARK-U2 `OFF -> ON`
+GYRO SYNC `Hold 3 sec`
+
+[FRONT PANEL]
+VERT GYROS 1 & 2 `CAGE by holding a bit`
+ADJUST STOPS `OFF -> ON`
+
+[FAN]
+FAN `OFF -> ON`
+
+
+
+
+
+
+
+
+
