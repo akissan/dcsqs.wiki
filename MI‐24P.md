@@ -2,13 +2,13 @@
 
 
 
-### [CBs]
+### Circuit Breakers
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CB.png">
 * LEFT & RIGHT CB PANELS `PULL LEVER UP`
 <br clear="both"/>
 
-### * [BATTERIES]
+### Batteries
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/ELECTRO.png">
 1. LEFT & RIGHT BATTERIES `OFF -> ON`
@@ -17,28 +17,28 @@
 <br clear="both"/>
 
 
-### [CANOPY]
+### Canopy
 
-<img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/ELECTRO.png">
+<img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CANOPY.png">
 * CANOPY `CLOSE`
 <br clear="both"/>
 
 
-### [FUEL CONTROL]
+### Fuel
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/FUEL.png">
 1. 5 Fuel switches `OFF -> ON`
 2. 4 Fuel boost pumps `OFF -> ON`
 <br clear="both"/>
 
-### [BRAKES]
+### Brakes
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/STOPS.png">
 1. Rotor Brake `DISENGAGE`
 2. Wheel Brake `ENGAGE`
 <br clear="both"/>
 
-### [APU & RPM & SEAL & SHUT OFF LEVELS]
+### APU
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/APU.png">
 1. APU START `CLICK`
@@ -54,14 +54,14 @@
 11. RPM `Wait for 2 to idle`
 <br clear="both"/>
 
-### [ПЗУ & THROTTLE]
+### Throttle
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/THROTTLE.png">
 1. ENGINE DUST PROTECTION (ПЗУ) `OFF -> ON`
-2. THROTTLE `0% -> 100%`
+2. THROTTLE `0% -> 100% using RMB`
 <br clear="both"/>
 
-### [BATTERIES]
+### Generators
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/ELECTRO_2.png">
 1. GENERATORS LEFT & RIGHT `OFF -> ON`
@@ -71,8 +71,7 @@
 5. RECTIFIERS LEFT & RIGHT `OFF -> ON`
 <br clear="both"/>
 
-
-### [LEFT WALL]
+### Navigation, RWR
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/NAV.png">
 1. APU `ON -> OFF`
@@ -82,7 +81,7 @@
 5. ARK-U2 `OFF -> ON`
 <br clear="both"/>
 
-### [LEFT WALL & FRONT PANEL]
+### Fan (& Gyros)
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CAGE.png">
 1. GYRO SYNC `Hold 3 sec`
