@@ -3,17 +3,17 @@
 
 
 ### [CBs]
-<img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/assets/3441161/fa1c8a06-a86b-4817-b0e7-17564cad2fa6">
-1. LEFT & RIGHT CB PANELS `PULL LEVER UP`
+<img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/assets/3441161/5300c67f-6f1e-4b44-a069-d7fefc15180c">
+* LEFT & RIGHT CB PANELS `PULL LEVER UP`
 <br clear="both"/>
 
-### [BATTERIES]
+### * [BATTERIES]
 1. LEFT & RIGHT BATTERIES `OFF -> ON`
 2. POWER FROM BATT `OFF -> ON`
 3. INVERTER 1 (ПО-750А) `OFF -> ON`
 
 ### [CANOPY]
-1. CANOPY `CLOSE`
+* CANOPY `CLOSE`
 
 ### [FUEL CONTROL]
 1. 5 Fuel switches `OFF -> ON`
