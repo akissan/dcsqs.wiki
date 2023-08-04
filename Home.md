@@ -6,4 +6,4 @@
 
 ## Rotary Wing
 
-* [MI-24P](./MI24)
+* [MI-24P](./MI‐24P)
