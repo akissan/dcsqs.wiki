@@ -6,7 +6,7 @@
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CB.png">
 
-* LEFT & RIGHT CB PANELS `PULL LEVER UP`
+* LEFT & RIGHT CB PANELS `Pull levels up`
 <br clear="both"/>
 
 ### Batteries
@@ -23,7 +23,7 @@
 
 <img align="left" height="200" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/CANOPY.png">
 
-* CANOPY `CLOSE`
+* CANOPY `Close`
 <br clear="both"/>
 
 
@@ -39,22 +39,22 @@
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/STOPS.png">
 
-1. Rotor Brake `DISENGAGE`
-2. Wheel Brake `ENGAGE`
+1. Rotor Brake `Disengage`
+2. _Wheel Brake_ `Engage`
 <br clear="both"/>
 
 ### APU
 
 <img align="left" height="400" hspace="20" vspace="5" src="https://github.com/akissan/dcsqs/blob/master/mi-24p/APU.png">
 
-1. APU START `CLICK`
+1. APU START `Click`
 2. SEAL `-> OPEN`
-3. START (Left) ENGINE `CLICK`
+3. START (Left) ENGINE `Click`
 4. RPM `Wait for 1 to increase`
 5. LEFT SHUT OFF LEVER `UP -> DOWN`
 6. RPM `Wait for idle`
 7. ENGINE START SELECTOR `LEFT -> RIGHT`
-8. START (Right) ENGINE `CLICK`
+8. START (Right) ENGINE `Click`
 9. RPM `Wait for 2 to increase`
 10. RIGHT SHUT OFF LEVER `UP -> DOWN`
 11. RPM `Wait for 2 to idle`
