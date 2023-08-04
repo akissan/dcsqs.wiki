@@ -1,6 +1,7 @@
 # Mi-24P Quick Startup
 
-
+## Source
+[Trickster Mi-24 Startup Guide](https://www.youtube.com/watch?v=3FWuGSMX5TY)
 
 ### Circuit Breakers
 
